@@ -137,7 +137,6 @@ body.light #modeToggle { color: #111; }
   box-shadow: 0 0 25px rgba(0,0,0,0.3);
   width: 320px;
   transition: all 0.3s ease;
-  display: grid;
 }
 body.light .player { background: rgba(255,255,255,0.6); color: #111; }
 .cov{
@@ -149,7 +148,6 @@ body.light .player { background: rgba(255,255,255,0.6); color: #111; }
   background-color: #c4f7d0;
   width: 210px;
   height: 30vh;
- 
   background-color: var(--text);
   border-radius: 15px;
   overflow: hidden;
@@ -308,3 +306,13 @@ body.light .playlist { background: rgba(255,255,255,0.6); color: #111; }
   justify-content: center;
   align-items: center;
 }
+
+/* @media (max-width:450px) {
+  .player{
+    max-width: 400px;
+  
+    
+  }
+  
+  
+} */
