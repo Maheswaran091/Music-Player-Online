@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -8,6 +9,7 @@
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
+
 <body class="dark">
   <header>
     <h1><i class="fa-solid fa-music"></i> Music Player</h1>
@@ -27,11 +29,16 @@
 
       <!-- Player Box -->
       <div class="player" id="playerBox">
-        <div class="cover-box">
-          <img id="cover" src="https://i.pinimg.com/736x/ae/31/c8/ae31c8133ba753a0fd618a50bf78f56d.jpg" alt="cover">
+        <div class="cov">
+          <div class="cover-box">
+            <img id="cover" src="https://i.pinimg.com/736x/ae/31/c8/ae31c8133ba753a0fd618a50bf78f56d.jpg" alt="cover">
+          </div>
         </div>
-        <h2 id="title">No Song Playing <i id="favBtn" class="fa-regular fa-heart"></i></h2>
-        <marquee behavior="" direction=""><h3 id="artist">---</h3></marquee>
+
+        <h2 id="title">Song Play<i id="favBtn" class="fa-regular fa-heart"></i></h2>
+        <marquee behavior="" direction="">
+          <h3 id="artist">Let's play the song</h3>
+        </marquee>
 
         <!-- Progress Bar -->
         <div class="progress-container">
@@ -69,10 +76,13 @@
         <h2><i class="fa-solid fa-music"></i> Playlist</h2>
         <button id="addSong"><i class="fa-solid fa-plus"></i> Add Song</button>
       </div>
-      <ul id="playlist"></ul>
+      <ul id="playlist"   class="PL"></ul>
     </aside>
   </div>
-
+  <footer class="footer">
+      <small>Made with  — Music is Beautifull ❤️ Once <code></code></small>
+    </footer>
   <script src="script.js"></script>
 </body>
+
 </html>

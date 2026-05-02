@@ -1,11 +1,35 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
 * { box-sizing: border-box; }
+:root{
+  --bg: #0f1724;
+  --card: linear-gradient(135deg,#1f2a44 0%, #25304a 100%);
+  --text: #e6eef8;
+  --muted: #9fb0d4;
+  --accent1: #7c5cff;
+  --accent2: #ff6b8a;
+  --glass: rgba(255,255,255,0.04);
+  --radius: 16px;
+  --shadow: 0 8px 28px rgba(2,6,23,0.6);
+}
+
+:root.light{
+  --bg: #f5f8ff;
+  --card: linear-gradient(135deg,#ffffff 0%, #f3f6ff 100%);
+  --text: #0b1220;
+  --muted: #51648a;
+  --accent1: #5b21b6;
+  --accent2: #d6336c;
+  --glass: rgba(11,18,32,0.03);
+  --shadow: 0 8px 28px rgba(10,20,40,0.05);
+}
+
 
 body {
   font-family: 'Poppins', sans-serif;
   margin: 0;
   padding: 0;
-  background: linear-gradient(135deg, #052b1e, #00b050);
+  /* background: linear-gradient(135deg, #052b1e, #00b050); */
+  background:linear-gradient(180deg, #071021 0%, var(--bg) 100%);
   color: white;
   transition: background 0.4s, color 0.4s;
 }
@@ -14,7 +38,11 @@ body.light {
   background: linear-gradient(135deg, #c4f7d0, #f0fff0);
   color: #111;
 }
-
+.light .search-container input {
+  color: rgb(66, 59, 59);
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  border: solid 1px rgb(224, 217, 217);
+}
 header {
   height: 10vh;
   width: auto;
@@ -22,7 +50,6 @@ header {
   justify-content: space-between;
   align-items: center;
   padding: 15px 25px;
-  /* background-color: #1db954; */
 }
 
 #modeToggle {
@@ -99,6 +126,9 @@ body.light #modeToggle { color: #111; }
 }
 
 /* Player */
+#playerBox{
+  width: 50vw;
+}
 .player {
   background: rgba(0,0,0,0.45);
   border-radius: 18px;
@@ -107,12 +137,20 @@ body.light #modeToggle { color: #111; }
   box-shadow: 0 0 25px rgba(0,0,0,0.3);
   width: 320px;
   transition: all 0.3s ease;
+  display: grid;
 }
 body.light .player { background: rgba(255,255,255,0.6); color: #111; }
-
+.cov{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 .cover-box {
-  width: 100%;
-  height: 220px;
+  background-color: #c4f7d0;
+  width: 210px;
+  height: 30vh;
+ 
+  background-color: var(--text);
   border-radius: 15px;
   overflow: hidden;
 }
@@ -204,8 +242,8 @@ body.light .player { background: rgba(255,255,255,0.6); color: #111; }
   background: rgba(0,0,0,0.4);
   border-radius: 18px;
   padding: 15px;
-  width: 300px;
-  max-height: 420px;
+  width: 350px;
+  max-height: 620px;
   overflow-y: hidden;
   
 }
@@ -257,10 +295,16 @@ body.light .playlist { background: rgba(255,255,255,0.6); color: #111; }
   cursor: pointer;
 }
 .playlist li:hover { background: rgba(255,255,255,0.2); }
-
 #addSong{
   border-radius: 10px;
-  border-color: aqua;
+  border-color: rgb(35, 41, 41);
   border: none;
-  background-color: aqua;  
+  background-color: rgb(132, 235, 200);  
+  cursor: pointer;
+}
+.footer{
+  padding-top: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
