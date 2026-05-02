@@ -1,26 +1,30 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
-* { box-sizing: border-box; }
-:root{
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
   --bg: #0f1724;
-  --card: linear-gradient(135deg,#1f2a44 0%, #25304a 100%);
+  --card: linear-gradient(135deg, #1f2a44 0%, #25304a 100%);
   --text: #e6eef8;
   --muted: #9fb0d4;
   --accent1: #7c5cff;
   --accent2: #ff6b8a;
-  --glass: rgba(255,255,255,0.04);
+  --glass: rgba(255, 255, 255, 0.04);
   --radius: 16px;
-  --shadow: 0 8px 28px rgba(2,6,23,0.6);
+  --shadow: 0 8px 28px rgba(2, 6, 23, 0.6);
 }
 
-:root.light{
+:root.light {
   --bg: #f5f8ff;
-  --card: linear-gradient(135deg,#ffffff 0%, #f3f6ff 100%);
+  --card: linear-gradient(135deg, #ffffff 0%, #f3f6ff 100%);
   --text: #0b1220;
   --muted: #51648a;
   --accent1: #5b21b6;
   --accent2: #d6336c;
-  --glass: rgba(11,18,32,0.03);
-  --shadow: 0 8px 28px rgba(10,20,40,0.05);
+  --glass: rgba(11, 18, 32, 0.03);
+  --shadow: 0 8px 28px rgba(10, 20, 40, 0.05);
 }
 
 
@@ -29,7 +33,7 @@ body {
   margin: 0;
   padding: 0;
   /* background: linear-gradient(135deg, #052b1e, #00b050); */
-  background:linear-gradient(180deg, #071021 0%, var(--bg) 100%);
+  background: linear-gradient(180deg, #071021 0%, var(--bg) 100%);
   color: white;
   transition: background 0.4s, color 0.4s;
 }
@@ -38,11 +42,13 @@ body.light {
   background: linear-gradient(135deg, #c4f7d0, #f0fff0);
   color: #111;
 }
+
 .light .search-container input {
   color: rgb(66, 59, 59);
-  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
   border: solid 1px rgb(224, 217, 217);
 }
+
 header {
   height: 10vh;
   width: auto;
@@ -59,7 +65,10 @@ header {
   font-size: 1.3rem;
   cursor: pointer;
 }
-body.light #modeToggle { color: #111; }
+
+body.light #modeToggle {
+  color: #111;
+}
 
 .container {
   display: flex;
@@ -81,10 +90,11 @@ body.light #modeToggle { color: #111; }
   border-radius: 30px;
   border: none;
   outline: none;
-  background: rgba(255,255,255,0.1);
+  background: rgba(255, 255, 255, 0.1);
   color: white;
   font-size: 1rem;
 }
+
 .search-icon {
   position: absolute;
   top: 50%;
@@ -99,7 +109,7 @@ body.light #modeToggle { color: #111; }
   top: 70px;
   left: 50%;
   transform: translateX(-50%);
-  background: rgba(0,0,0,0.5);
+  background: rgba(0, 0, 0, 0.5);
   backdrop-filter: blur(8px);
   border-radius: 15px;
   padding: 15px;
@@ -109,14 +119,16 @@ body.light #modeToggle { color: #111; }
   overflow-y: auto;
   z-index: 10;
 }
+
 .search-results div {
   padding: 8px;
-  border-bottom: 1px solid rgba(255,255,255,0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   cursor: pointer;
-  
+
 }
+
 .search-results div:hover {
-  background: rgba(255,255,255,0.15);
+  background: rgba(255, 255, 255, 0.15);
 }
 
 /* Blur Effect when searching */
@@ -126,24 +138,27 @@ body.light #modeToggle { color: #111; }
 }
 
 /* Player */
-#playerBox{
-  width: 50vw;
-}
 .player {
-  background: rgba(0,0,0,0.45);
+  background: rgba(0, 0, 0, 0.45);
   border-radius: 18px;
   padding: 20px;
   text-align: center;
-  box-shadow: 0 0 25px rgba(0,0,0,0.3);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
   width: 320px;
   transition: all 0.3s ease;
 }
-body.light .player { background: rgba(255,255,255,0.6); color: #111; }
-.cov{
+
+body.light .player {
+  background: rgba(255, 255, 255, 0.6);
+  color: #111;
+}
+
+.cov {
   display: flex;
   justify-content: center;
   align-items: center;
 }
+
 .cover-box {
   background-color: #c4f7d0;
   width: 210px;
@@ -152,14 +167,30 @@ body.light .player { background: rgba(255,255,255,0.6); color: #111; }
   border-radius: 15px;
   overflow: hidden;
 }
+
 .cover-box img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
-.player h2 { margin: 10px 0 5px; font-size: 1.2rem; display: flex; justify-content: center; align-items: center; gap: 10px; }
-.player h2 i { cursor: pointer; transition: 0.3s; }
-.player h2 i.fav { color: red; }
+
+.player h2 {
+  margin: 10px 0 5px;
+  font-size: 1.2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.player h2 i {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.player h2 i.fav {
+  color: red;
+}
 
 .progress-container {
   display: flex;
@@ -168,14 +199,21 @@ body.light .player { background: rgba(255,255,255,0.6); color: #111; }
   gap: 8px;
   margin: 10px 0;
 }
-#progress { flex: 1; accent-color: #1db954; cursor: pointer; }
+
+#progress {
+  flex: 1;
+  accent-color: #1db954;
+  cursor: pointer;
+}
 
 .controls {
   display: flex;
   justify-content: center;
   gap: 20px;
 }
+
 .controls button {
+  width: 45px;
   background: #00c851;
   border: none;
   color: white;
@@ -184,8 +222,13 @@ body.light .player { background: rgba(255,255,255,0.6); color: #111; }
   font-size: 1.1rem;
   cursor: pointer;
   transition: 0.3s;
+
 }
-.controls button:hover { background: #1ed760; transform: scale(1.1); }
+
+.controls button:hover {
+  background: #1ed760;
+  transform: scale(1.1);
+}
 
 .extras {
   display: flex;
@@ -194,9 +237,16 @@ body.light .player { background: rgba(255,255,255,0.6); color: #111; }
   gap: 15px;
   margin-top: 10px;
 }
-#volume { width: 90px; accent-color: #1db954; }
 
-.more-container { position: relative; }
+#volume {
+  width: 90px;
+  accent-color: #1db954;
+}
+
+.more-container {
+  position: relative;
+}
+
 .more-container button {
   background: #00c851;
   border: none;
@@ -205,11 +255,12 @@ body.light .player { background: rgba(255,255,255,0.6); color: #111; }
   border-radius: 8px;
   cursor: pointer;
 }
+
 .dropdown {
   position: absolute;
   bottom: 40px;
   right: 0;
-  background: rgba(0,0,0,0.8);
+  background: rgba(0, 0, 0, 0.8);
   backdrop-filter: blur(6px);
   border-radius: 10px;
   padding: 10px;
@@ -217,8 +268,9 @@ body.light .player { background: rgba(255,255,255,0.6); color: #111; }
   display: flex;
   flex-direction: column;
   gap: 8px;
-  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
 }
+
 .dropdown a {
   text-decoration: none;
   color: white;
@@ -227,29 +279,35 @@ body.light .player { background: rgba(255,255,255,0.6); color: #111; }
   gap: 8px;
   font-size: 0.9rem;
 }
+
 .dropdown a:hover {
-  background: rgba(255,255,255,0.1);
+  background: rgba(255, 255, 255, 0.1);
   border-radius: 6px;
   padding-left: 5px;
   transition: 0.2s;
 }
-.hidden { display: none; }
+
+.hidden {
+  display: none;
+}
 
 /* Playlist */
 .playlist {
-  background: rgba(0,0,0,0.4);
+  background: rgba(0, 0, 0, 0.4);
   border-radius: 18px;
   padding: 15px;
   width: 350px;
   max-height: 620px;
   overflow-y: hidden;
-  
+
 }
+
 .playlist-section {
-  background: rgba(0,0,0,0.3);
+  background: rgba(0, 0, 0, 0.3);
   padding: 1rem;
   border-radius: 20px;
-  overflow: hidden; /* 👈 ensures content + scrollbar respect rounded corners */
+  overflow: hidden;
+  /* 👈 ensures content + scrollbar respect rounded corners */
   position: relative;
 }
 
@@ -258,7 +316,7 @@ body.light .player { background: rgba(255,255,255,0.6); color: #111; }
   max-height: 300px;
   overflow-y: auto;
   scrollbar-width: thin;
-  scrollbar-color: rgba(255,255,255,0.4) transparent;
+  scrollbar-color: rgba(255, 255, 255, 0.4) transparent;
   padding-right: 5px;
 }
 
@@ -272,47 +330,54 @@ body.light .player { background: rgba(255,255,255,0.6); color: #111; }
 }
 
 #playlist::-webkit-scrollbar-thumb {
-  background: rgba(255,255,255,0.3);
+  background: rgba(255, 255, 255, 0.3);
   border-radius: 10px;
 }
 
 #playlist::-webkit-scrollbar-thumb:hover {
-  background: rgba(255,255,255,0.5);
+  background: rgba(255, 255, 255, 0.5);
 }
 
-body.light .playlist { background: rgba(255,255,255,0.6); color: #111; }
+body.light .playlist {
+  background: rgba(255, 255, 255, 0.6);
+  color: #111;
+}
 
 .playlist-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
+
 .playlist li {
   padding: 8px;
-  border-bottom: 1px solid rgba(255,255,255,0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   cursor: pointer;
 }
-.playlist li:hover { background: rgba(255,255,255,0.2); }
-#addSong{
+
+.playlist li:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+#addSong {
   border-radius: 10px;
   border-color: rgb(35, 41, 41);
   border: none;
-  background-color: rgb(132, 235, 200);  
+  background-color: rgb(132, 235, 200);
   cursor: pointer;
 }
-.footer{
-  padding-top: 10px;
+
+.footer {
+  padding-top: 1px;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 
-/* @media (max-width:450px) {
-  .player{
-    max-width: 400px;
-  
-    
+@media (min-width:700px) {
+  #playerBox {
+    width: 50vw;
   }
-  
-  
-} */
+
+
+}
